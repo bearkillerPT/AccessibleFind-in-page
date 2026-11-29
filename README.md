@@ -2,9 +2,29 @@
 
 This project is an accessibility-focused browser extension intended to replace the default find-in-page (Ctrl+F) of Chromium-based browsers and Firefox. I've been diagnosed with Retinitis Pigmentosa, a degenerative eye condition that severely impacts my vision. As a result, I found it challenging to use the default find-in-page feature, which often made it difficult to locate search results on a page. This extension aims to address these challenges with large, customizable highlights and effects that make results easy to see and easy to locate.
 
-<img src="docs/images/find-bar.png" alt="The find bar searching for “lighthouse”: every match highlighted in yellow, the current one dark with yellow text in an orange frame, the rest of the page dimmed, and the current match repeated in large text right below it" width="720" />
+## Contents
+
+- [Demo](#demo)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage and keyboard shortcuts](#usage)
+  - [Where it can't run](#where-it-cant-run)
+- [Ideas for the future](#ideas-for-the-future)
+- [Development](#development)
+- [Contributing](#contributing)
+- [Privacy](#privacy)
+- [License](#license)
+
+## Demo
+
+<a href="https://www.youtube.com/watch?v=9k-zGguDNWg">
+  <img src="https://i.ytimg.com/vi/9k-zGguDNWg/maxresdefault.jpg" alt="" width="640" /><br />
+  Watch the narrated demo on YouTube (3:07)
+</a>
 
 ## Features
+
+<img src="docs/images/find-bar.png" alt="The find bar searching for “lighthouse”: every match highlighted in yellow, the current one dark with yellow text in an orange frame, the rest of the page dimmed, and the current match repeated in large text right below it" width="720" />
 
 - **Highlights you can see:** your own colors for matches and for the current match, an underline that doesn't rely on color, and a border around the current match.
 - **Find the current match quickly:** blinking and a ring that shrinks onto the match (as slow and as thick as you like), plus a spotlight that dims the rest of the page, guide lines across the screen, and a magnifier that repeats the match in large text right next to it, which you can turn on from the find bar. The find bar steps aside if it would cover the match.
